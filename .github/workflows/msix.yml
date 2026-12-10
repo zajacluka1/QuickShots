@@ -23,7 +23,7 @@ permissions:
 
 jobs:
   package:
-    name: Build QuickShot MSIX
+    name: Build QuickShots MSIX
     runs-on: windows-latest
     timeout-minutes: 30
     steps:
@@ -73,9 +73,9 @@ jobs:
               $channel = 'store-candidate'
           }
           else {
-              $identityName = 'org.zajacluka1.QuickShot.CI'
+              $identityName = 'org.zajacluka1.QuickShots.CI'
               $publisher = 'CN=GitHub Actions CI'
-              $publisherDisplayName = 'QuickShot CI only'
+              $publisherDisplayName = 'QuickShots CI only'
               $channel = 'ci-validation-only'
           }
 
@@ -94,9 +94,9 @@ jobs:
           }
           $identityNode.SetAttribute('Name', $identityName)
           $identityNode.SetAttribute('Publisher', $publisher)
-          $displayNameNode.InnerText = 'QuickShot'
+          $displayNameNode.InnerText = 'QuickShots'
           $publisherDisplayNameNode.InnerText = $publisherDisplayName
-          $visualElements.SetAttribute('DisplayName', 'QuickShot')
+          $visualElements.SetAttribute('DisplayName', 'QuickShots')
           $manifest.Save((Join-Path $PWD $manifestPath))
           "MSIX_CHANNEL=$channel" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
           "Package channel: $channel"
@@ -104,7 +104,7 @@ jobs:
       - name: Build MSIX upload package
         shell: pwsh
         run: |
-          msbuild "Packaging/QuickShot.Package.wapproj" /m /restore /p:Platform=x64 /p:Configuration=Release /p:UapAppxPackageBuildMode=CI /p:AppxBundle=Never /p:AppxPackageSigningEnabled=false /p:GenerateAppInstallerFile=false
+          msbuild "Packaging/QuickShots.Package.wapproj" /m /restore /p:Platform=x64 /p:Configuration=Release /p:UapAppxPackageBuildMode=CI /p:AppxBundle=Never /p:AppxPackageSigningEnabled=false /p:GenerateAppInstallerFile=false
           if ($LASTEXITCODE -ne 0) { throw 'MSIX packaging failed.' }
 
       - name: Verify MSIX upload output
@@ -119,7 +119,7 @@ jobs:
       - name: Upload MSIX artifact
         uses: actions/upload-artifact@v7
         with:
-          name: quickshot-${{ env.MSIX_CHANNEL }}-${{ github.run_number }}
+          name: quickshots-${{ env.MSIX_CHANNEL }}-${{ github.run_number }}
           path: Packaging/AppPackages/
           if-no-files-found: error
           retention-days: 14

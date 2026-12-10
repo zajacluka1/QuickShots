@@ -18,7 +18,7 @@ internal static class Program
     [STAThread] public static void Main(string[] args)
     {
         var app = new Application();
-        app.DispatcherUnhandledException += (_, e) => { MessageBox.Show("QuickShot could not complete that action.\n\nDetails: " + e.Exception.Message, "QuickShot"); e.Handled = true; };
+        app.DispatcherUnhandledException += (_, e) => { MessageBox.Show("QuickShots could not complete that action.\n\nDetails: " + e.Exception.Message, "QuickShots"); e.Handled = true; };
 #if SNIPCANVAS_DIAGNOSTICS
         if (Array.Exists(args, a => a == "--self-test")) { SelfTest.Run(); return; }
         if (Array.Exists(args, a => a == "--visual-check")) { SelfTest.VisualCheck(); return; }
@@ -204,7 +204,7 @@ internal sealed partial class MainWindow : Window
     internal static string SavePreviousScreenshot(BitmapSource image, string folder)
     {
         Directory.CreateDirectory(folder);
-        string path = System.IO.Path.Combine(folder, "QuickShot-" + DateTime.Now.ToString("yyyy-MM-dd-HHmmss-fff") + "-" + Guid.NewGuid().ToString("N") + ".png");
+        string path = System.IO.Path.Combine(folder, "QuickShots-" + DateTime.Now.ToString("yyyy-MM-dd-HHmmss-fff") + "-" + Guid.NewGuid().ToString("N") + ".png");
         var encoder = new PngBitmapEncoder();
         encoder.Frames.Add(BitmapFrame.Create(image));
         using (var file = new FileStream(path, FileMode.CreateNew, FileAccess.Write)) encoder.Save(file);

@@ -18,7 +18,7 @@ internal static class CapturePreviewTest
 
     internal static void Run()
     {
-        string folder = Path.Combine(Path.GetTempPath(), "QuickShot-preview-" + Guid.NewGuid().ToString("N"));
+        string folder = Path.Combine(Path.GetTempPath(), "QuickShots-preview-" + Guid.NewGuid().ToString("N"));
         MainWindow? window = null;
         const BindingFlags flags = BindingFlags.Instance | BindingFlags.NonPublic;
         void Check(bool condition, string message) { if (!condition) throw new Exception(message); }

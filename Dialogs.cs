@@ -10,7 +10,7 @@ namespace SnipCanvas;
 internal static class Dialogs
 {
     private static ImageSource? appIcon;
-    internal static ImageSource AppIcon => appIcon ??= BitmapFrame.Create(new Uri("pack://application:,,,/assets/snipcanvas.ico"));
+    internal static ImageSource AppIcon => appIcon ??= BitmapFrame.Create(new Uri("pack://application:,,,/assets/quickshots.ico"));
 
     internal static Window Create(Window? owner, string title, double width)
     {
@@ -31,7 +31,7 @@ internal static class Dialogs
     /// <summary>Tells the user something went wrong, in plain language, with the technical reason underneath.</summary>
     internal static void Problem(Window? owner, string title, string message, string? details = null)
     {
-        var dialog = Create(owner, "QuickShot", 460);
+        var dialog = Create(owner, "QuickShots", 460);
         var layout = new Grid { Margin = new Thickness(24) };
         layout.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Auto });
         layout.ColumnDefinitions.Add(new ColumnDefinition());

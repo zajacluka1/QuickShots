@@ -1,4 +1,4 @@
-# QuickShot — product identity
+# QuickShots — product identity
 
 **Positioning:** the fast, no-friction Windows screenshot tool for people who need to capture a moment that is about to disappear.
 
@@ -10,6 +10,6 @@
 
 **Signature feature:** configurable delayed capture (Off / 3 / 5 / 10 seconds) with a visible, non-activating countdown and Esc cancellation.
 
-**Product boundary:** prioritise fast capture, timer, copy, and quick annotation. Do not copy ScreenCraft's numbered how-to markers or SnapFlow's date-based archive behaviour.
+**Product boundary:** prioritise fast capture, timer, copy, and quick annotation. Do not copy ScreenCrafty's numbered how-to markers or SnapFlows's date-based archive behaviour.
 
 **Voice:** short verbs, clear keyboard hints, and immediate feedback.
