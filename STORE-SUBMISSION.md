@@ -161,7 +161,7 @@ A trailer is optional. Do not include stock footage or a mock-up in place of act
 
 For a first submission, recommended: **Don't publish this submission until I select Publish now**. This gives you control over the public release after certification. Once Microsoft returns a successful certification result and the listing preview is checked, use Publish now when ready.
 
-Choose automatic publication only if the app should become available immediately after it passes certification and any scheduling settings are correct.
+Choose automatic publication only if the app should become available immediately after it passes certification and any scheduling settings are correct. To schedule publication, choose Start publishing this submission on and set a date and time at least 24 hours in the future; certification or publishing delays can push actual availability later.
 
 ### Notes for certification
 
