@@ -12,7 +12,7 @@ $results = @($checkOutput | Where-Object { $_ -like 'PASS:*' } | ForEach-Object 
 $checkFolder = Join-Path $PSScriptRoot '.checks'
 $stage = Join-Path $checkFolder ('release-' + [Guid]::NewGuid().ToString('N'))
 
-dotnet publish QuickShot.csproj -c Release -r win-x64 --self-contained true -p:EnableDiagnostics=false -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugType=None -p:DebugSymbols=false -o $stage
+dotnet publish SnipCanvas.csproj -c Release -r win-x64 --self-contained true -p:EnableDiagnostics=false -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugType=None -p:DebugSymbols=false -o $stage
 if ($LASTEXITCODE -ne 0) { throw 'Release publish failed.' }
 $exe = Join-Path $stage 'QuickShot.exe'
 $hash = (Get-FileHash -LiteralPath $exe -Algorithm SHA256).Hash
