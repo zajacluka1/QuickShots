@@ -26,6 +26,7 @@ internal sealed partial class MainWindow
             var value = JsonSerializer.Deserialize<CapturePreferences>(File.ReadAllText(PreferencesPath));
             if (value != null && !string.IsNullOrWhiteSpace(value.SaveFolder) && Path.IsPathFullyQualified(value.SaveFolder)) {
                 if (!value.Shortcut.IsValid) value.Shortcut = CaptureHotkey.Default;
+                if (value.DelaySeconds is not (0 or 3 or 5 or 10)) value.DelaySeconds = 0;
                 return value;
             }
         } catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException || ex is JsonException || ex is ArgumentException) { }
