@@ -54,7 +54,7 @@ For questions about personal information, describe the distinction accurately: Q
 | Generative AI | No. |
 | Game declarations | Not applicable. |
 
-Leave install-drive and Windows backup declarations at the Partner Center defaults unless the portal or your product configuration requires otherwise. Do not claim a capability you have not tested.
+Keep both default-on declarations checked: customers can install to alternate or removable drives, and Windows can include app data in automatic OneDrive backups. These are Partner Center defaults; uncheck them only if you deliberately want to restrict those behaviors.
 
 ### System requirements
 
