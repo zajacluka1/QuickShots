@@ -8,11 +8,11 @@
     <Nullable>enable</Nullable>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <AssemblyName>SnipCanvas</AssemblyName>
-    <Product>SnipCanvas</Product>
-    <Title>SnipCanvas</Title>
-    <Description>A simple screenshot capture and editing app for Windows.</Description>
+    <Product>QuickShot</Product>
+    <Title>QuickShot</Title>
+    <Description>Fast Windows screenshot capture with a configurable countdown timer.</Description>
     <Version>1.0.0</Version>
-    <Authors>SnipCanvas contributors</Authors>
+    <Authors>QuickShot contributors</Authors>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <EnableDiagnostics Condition="'$(EnableDiagnostics)' == ''">false</EnableDiagnostics>
     <ApplicationIcon>assets/snipcanvas.ico</ApplicationIcon>
