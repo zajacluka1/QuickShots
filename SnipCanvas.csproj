@@ -7,15 +7,15 @@
     <ImplicitUsings>disable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <ApplicationManifest>app.manifest</ApplicationManifest>
-    <AssemblyName>QuickShot</AssemblyName>
-    <Product>QuickShot</Product>
-    <Title>QuickShot</Title>
+    <AssemblyName>QuickShots</AssemblyName>
+    <Product>QuickShots</Product>
+    <Title>QuickShots</Title>
     <Description>Fast Windows screenshot capture with a configurable countdown timer.</Description>
     <Version>1.0.0</Version>
-    <Authors>QuickShot contributors</Authors>
+    <Authors>QuickShots contributors</Authors>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <EnableDiagnostics Condition="'$(EnableDiagnostics)' == ''">false</EnableDiagnostics>
-    <ApplicationIcon>assets/snipcanvas.ico</ApplicationIcon>
+    <ApplicationIcon>assets/quickshots.ico</ApplicationIcon>
   </PropertyGroup>
   <PropertyGroup Condition="'$(EnableDiagnostics)' == 'true'">
     <DefineConstants>$(DefineConstants);SNIPCANVAS_DIAGNOSTICS</DefineConstants>
@@ -25,8 +25,8 @@
   </ItemGroup>
   <ItemGroup>
     <FrameworkReference Update="Microsoft.NETCore.App;Microsoft.WindowsDesktop.App" RuntimeFrameworkVersion="8.0.31" />
-    <Resource Include="assets/snipcanvas.ico" />
-    <Resource Include="assets/snipcanvas.png" />
+    <Resource Include="assets/quickshots.ico" />
+    <Resource Include="assets/quickshots.png" />
     <Content Include="LICENSE;THIRD-PARTY-NOTICES.md;licenses/*.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
   </ItemGroup>
 </Project>

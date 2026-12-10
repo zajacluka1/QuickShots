@@ -5,20 +5,20 @@ if (!$Compiler) {
     $installed = Get-Command ISCC.exe -ErrorAction SilentlyContinue
     $candidates = @(
         $installed.Source,
-        (Join-Path $env:LOCALAPPDATA 'QuickShotBuildTools\InnoSetup6\ISCC.exe'),
+        (Join-Path $env:LOCALAPPDATA 'QuickShotsBuildTools\InnoSetup6\ISCC.exe'),
         (Join-Path ${env:ProgramFiles(x86)} 'Inno Setup 6\ISCC.exe'),
         (Join-Path $env:ProgramFiles 'Inno Setup 6\ISCC.exe')
     )
     $Compiler = $candidates | Where-Object { $_ -and (Test-Path -LiteralPath $_) } | Select-Object -First 1
 }
 if (!$Compiler) { throw 'Install Inno Setup 6 or pass -Compiler with the path to ISCC.exe.' }
-if (!(Test-Path -LiteralPath (Join-Path $ReleaseFolder 'QuickShot.exe'))) { throw 'Run release.ps1 to build the app first.' }
+if (!(Test-Path -LiteralPath (Join-Path $ReleaseFolder 'QuickShots.exe'))) { throw 'Run release.ps1 to build the app first.' }
 $ReleaseFolder = (Resolve-Path -LiteralPath $ReleaseFolder).Path
-& $Compiler "/DReleaseDir=$ReleaseFolder" 'installer/QuickShot.iss'
+& $Compiler "/DReleaseDir=$ReleaseFolder" 'installer/QuickShots.iss'
 if ($LASTEXITCODE -ne 0) { throw 'Installer compilation failed.' }
-$lines = foreach ($name in @('QuickShot.exe', 'QuickShot-Setup.exe')) {
+$lines = foreach ($name in @('QuickShots.exe', 'QuickShots-Setup.exe')) {
     $hash = (Get-FileHash -LiteralPath (Join-Path $ReleaseFolder $name) -Algorithm SHA256).Hash
     "$hash  $name"
 }
 Set-Content -LiteralPath (Join-Path $ReleaseFolder 'SHA256.txt') -Value $lines -Encoding ASCII
-Write-Output "Installer ready: $ReleaseFolder/QuickShot-Setup.exe"
+Write-Output "Installer ready: $ReleaseFolder/QuickShots-Setup.exe"
