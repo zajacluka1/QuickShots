@@ -4,7 +4,7 @@
 #define AppVersion GetVersionNumbersString(ReleaseDir + "\QuickShot.exe")
 
 [Setup]
-AppId={{E6488497-589B-44F1-BBBC-F6A2E58193E8}
+AppId={{4B51C39A-7D8E-4C12-967A-68D46E91F53B}
 AppName=QuickShot
 AppVersion={#AppVersion}
 AppVerName=QuickShot {#AppVersion}
