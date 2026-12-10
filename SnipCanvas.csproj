@@ -7,7 +7,7 @@
     <ImplicitUsings>disable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <ApplicationManifest>app.manifest</ApplicationManifest>
-    <AssemblyName>SnipCanvas</AssemblyName>
+    <AssemblyName>QuickShot</AssemblyName>
     <Product>QuickShot</Product>
     <Title>QuickShot</Title>
     <Description>Fast Windows screenshot capture with a configurable countdown timer.</Description>
