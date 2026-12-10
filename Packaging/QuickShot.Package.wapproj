@@ -18,12 +18,12 @@
   </PropertyGroup>
   <Import Project="$(WapProjPath)\Microsoft.DesktopBridge.props" />
   <PropertyGroup>
-    <ProjectGuid>{4B51C39A-7D8E-4C12-967A-68D46E91F53B}</ProjectGuid>
+    <ProjectGuid>{C8B2D59F-0A26-48EF-95B7-DF27A9D6C14B}</ProjectGuid>
     <TargetPlatformVersion>10.0.26100.0</TargetPlatformVersion>
     <TargetPlatformMinVersion>10.0.19041.0</TargetPlatformMinVersion>
     <DefaultLanguage>en-US</DefaultLanguage>
     <AppxPackageSigningEnabled>false</AppxPackageSigningEnabled>
-    <UapAppxPackageBuildMode>StoreUpload</UapAppxPackageBuildMode>
+    <UapAppxPackageBuildMode>CI</UapAppxPackageBuildMode>
     <AppxBundle>Never</AppxBundle>
     <AppxBundlePlatforms>x64</AppxBundlePlatforms>
     <GenerateAppInstallerFile>false</GenerateAppInstallerFile>
