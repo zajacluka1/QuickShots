@@ -149,7 +149,7 @@ internal static partial class SelfTest
                 window.PreviewToast("Saved to QuickShots");
                 Snap(window, "toast-" + mode);
 
-                if (!dark) preferences.DelaySeconds = 5;
+                if (!dark) { preferences.DelaySeconds = 5; preferences.SaveFolder = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyPictures), "QuickShots"); }
                 window.ShowSettings(); Snap(window, "settings-" + mode);
                 window.ShowEditor();
             }
