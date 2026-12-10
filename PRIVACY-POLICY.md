@@ -8,7 +8,7 @@ QuickShots is a Windows screenshot utility with an optional preparation countdow
 
 When you start an area, window or full-screen capture, QuickShots accesses the screen content needed to create the still image you requested. You may set a delay of Off, 3, 5 or 10 seconds before the capture overlay appears. The delay changes when capture begins; it does not create a recording or send data anywhere.
 
-A screenshot can include personal information that is visible on the selected screen. QuickShots processes the image locally. The app also uses the Windows clipboard when you choose Copy, when you paste an image through an explicit app action if available, or when the automatic-copy preference is enabled.
+A screenshot can include personal information that is visible on the selected screen. QuickShots processes the image locally. The app also uses the Windows clipboard when you choose Copy or when the automatic-copy preference is enabled.
 
 ## Files and settings stored on your PC
 
