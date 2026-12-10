@@ -118,11 +118,10 @@ Do not use competitor titles or pricing claims.
 
 | Field | Value |
 |---|---|
-| Short title | QuickShots |
-| Sort title | QuickShots |
+| Short title | Leave blank; this is not an Xbox listing. |
+| Sort title | Leave blank unless you need an alternate spelling for search. |
 | Voice title | Leave blank; no Xbox listing. |
 | Additional system requirements | Leave blank. |
-| Developed by | MMCCC |
 | Additional license terms | Leave blank; the package includes MIT and third-party notices. |
 
 **Copyright and trademark text:**
@@ -213,7 +212,7 @@ The Partner Center account owner is notified automatically. Add Developer or Man
 - [ ] Confirm x64 architecture, Windows.Desktop target and package version.
 - [ ] Add four current desktop PNG screenshots with captions.
 - [ ] Enter the privacy policy in PRIVACY-POLICY.md directly, or publish it at a public URL.
-- [ ] Replace the support-contact instruction with a real, monitored contact.
+- [ ] Consider adding a real, monitored support email or public support URL (recommended, but optional for a non-Xbox Windows app).
 - [ ] Complete the IARC questionnaire truthfully.
 - [ ] Review the final Store listing preview.
 - [ ] Keep publication on hold until you are ready for release.
