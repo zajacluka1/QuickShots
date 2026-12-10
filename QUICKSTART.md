@@ -5,7 +5,7 @@ A simple screenshot editor for Windows. Capture, annotate, copy, and share.
 ## Start
 
 1. Run **QuickShot-Setup.exe** to install for your Windows account, then open QuickShot from Start. You can add a desktop shortcut during setup. No administrator access or separate .NET installation is needed. For portable use, extract **QuickShot-Windows-x64.zip** to a permanent folder and open **QuickShot.exe**. Keep its license notices alongside the executable.
-2. Press **Print Screen**, or choose **Capture an area**, **Capture a window**, or **Full screen**. Set a delay in **Settings > Capture delay** to Off, 3, 5, or 10 seconds; press **Esc** to cancel the countdown. Press **Esc** to cancel.
+2. Press **Print Screen**, or choose **Capture an area**, **Capture a window**, or **Full screen**. Set a delay in **Settings > Capture delay** to Off, 3, 5, or 10 seconds; press **Esc** to cancel the countdown.
 3. Your screenshot saves in the background. A small bottom-right preview appears for three seconds (hover over it to keep it open); click it to open the editor and add arrows, boxes, text, blur, or crop. Ignore it to keep working. New captures are also copied automatically; use **Copy** after editing, or **Save** to save your edits. **Open folder** opens the screenshot folder selected in Settings, and the home screen lists your recent screenshots so you can reopen them.
 
 If Windows opens its own snipping tool, disable **Use the Print Screen key to open screen capture** in Windows keyboard accessibility settings. Close other screenshot apps if Print Screen is unavailable.
