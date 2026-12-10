@@ -149,6 +149,7 @@ internal static partial class SelfTest
                 window.PreviewToast("Saved to QuickShots");
                 Snap(window, "toast-" + mode);
 
+                if (!dark) preferences.DelaySeconds = 5;
                 window.ShowSettings(); Snap(window, "settings-" + mode);
                 window.ShowEditor();
             }
