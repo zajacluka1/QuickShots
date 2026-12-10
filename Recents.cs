@@ -19,7 +19,7 @@ internal static class Recents
             var directory = new DirectoryInfo(folder);
             if (!directory.Exists) return new();
             return directory.EnumerateFiles("*.png")
-                .Where(file => file.Name.StartsWith("SnipCanvas-", StringComparison.OrdinalIgnoreCase))
+                .Where(file => file.Name.StartsWith("QuickShot-", StringComparison.OrdinalIgnoreCase))
                 .OrderByDescending(file => file.LastWriteTimeUtc)
                 .Take(count)
                 .Select(file => new RecentItem(file.FullName, file.LastWriteTime))
