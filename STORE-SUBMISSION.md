@@ -42,13 +42,13 @@ For questions about personal information, describe the distinction accurately: Q
 
 **Website:** Leave blank until a public QuickShots product site exists.
 
-**Support contact:** Enter a monitored support email address or public support URL. Required action: replace this instruction with the real support contact before submission. Do not submit a placeholder.
+**Support contact:** This field is optional for a non-Xbox Windows app but recommended. If available, enter a monitored support email address or public support URL. Do not submit a placeholder. Microsoft does not provide app-specific support to customers.
 
 ### Product declarations
 
 | Partner Center declaration | Recommended response |
 |---|---|
-| Purchases outside Microsoft Store commerce | No. QuickShots has no paid features or in-app purchases. |
+| Purchases outside Microsoft Store commerce | Yes / checked | QuickShots has no purchases and does not use Microsoft Store commerce; Microsoft instructs apps that do not use Microsoft Commerce to check this declaration. |
 | Tested against accessibility guidelines | No for this release. Full screen-reader, high-contrast, Magnifier and assistive-technology validation has not been completed. |
 | Pen and ink support | No. No dedicated Windows Ink workflow is advertised. |
 | Generative AI | No. |
@@ -128,7 +128,7 @@ Do not use competitor titles or pricing claims.
 
 > Copyright © 2026 SnipCanvas contributors. QuickShots source code and original artwork are licensed under the MIT License.
 
-The Developed by value should match PublisherDisplayName in the manifest.
+The publisher display name shown in the package identity is MMCCC.
 
 ### Desktop screenshots
 
