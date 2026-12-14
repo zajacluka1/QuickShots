@@ -19,7 +19,7 @@ Branded release packages have not been published yet. To build a local Windows x
 
 New installations save to **Pictures\QuickShots**. No screenshots, preferences, or personal data are included in the source or release packages.
 
-Capture an area, a window, or your main screen. Set a 3-, 5-, or 10-second delay when you need time to open a menu or prepare a transient screen. Add arrows, boxes and text, blur an area, or crop your screenshot. Then copy it, share it, or save it as a PNG.
+Capture an area, a window, or your main screen. Set a 3-, 5-, 10-, or 15-second delay when you need time to open a menu or prepare a transient screen. Add arrows, boxes and text, blur an area, or crop your screenshot. Then copy it, share it, or save it as a PNG.
 
 Every new screenshot saves immediately in the background. A small preview appears at the bottom right for three seconds without taking focus. Click it to open the screenshot in the editor, or keep working and let it disappear. Hovering over the preview pauses its countdown. You can also open the latest screenshot from the tray icon, or reopen any earlier one from **Recent screenshots** on the home screen. By default, screenshots are copied to the clipboard; automatic copying can be changed in Settings. Press Ctrl+V to paste. After editing, click **Copy** or press Ctrl+C to copy the updated version. Canceling a capture leaves the clipboard unchanged and does not reopen a hidden app.
 
