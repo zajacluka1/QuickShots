@@ -26,7 +26,7 @@ internal sealed partial class MainWindow
             var value = JsonSerializer.Deserialize<CapturePreferences>(File.ReadAllText(PreferencesPath));
             if (value != null && !string.IsNullOrWhiteSpace(value.SaveFolder) && Path.IsPathFullyQualified(value.SaveFolder)) {
                 if (!value.Shortcut.IsValid) value.Shortcut = CaptureHotkey.Default;
-                if (value.DelaySeconds is not (0 or 3 or 5 or 10)) value.DelaySeconds = 0;
+                if (value.DelaySeconds is not (0 or 3 or 5 or 10 or 15)) value.DelaySeconds = 0;
                 return value;
             }
         } catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException || ex is JsonException || ex is ArgumentException) { }
@@ -114,7 +114,7 @@ internal sealed partial class MainWindow
         }
         shortcutControls.Children.Add(Ui.Styled("Button", "Change", ChangeCaptureShortcut, "Choose a different capture shortcut"));
         Row(capture, "Capture shortcut", active ? "Works in any app, even when QuickShots is closed to the tray." : "Not available right now. Another app or Windows may be using it.", shortcutControls);
-        int[] delayValues = { 0, 3, 5, 10 };
+        int[] delayValues = { 0, 3, 5, 10, 15 };
         var delay = new ComboBox { Width = 128, MinHeight = 34 };
         foreach (int seconds in delayValues) delay.Items.Add(seconds == 0 ? "Off" : seconds + " seconds");
         delay.SelectedIndex = Array.IndexOf(delayValues, preferences.DelaySeconds);
