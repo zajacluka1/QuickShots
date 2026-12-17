@@ -11,7 +11,7 @@
     <Product>QuickShots</Product>
     <Title>QuickShots</Title>
     <Description>Fast Windows screenshot capture with a configurable countdown timer.</Description>
-    <Version>1.0.0</Version>
+    <Version>1.0.2</Version>
     <Authors>QuickShots contributors</Authors>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <EnableDiagnostics Condition="'$(EnableDiagnostics)' == ''">false</EnableDiagnostics>
