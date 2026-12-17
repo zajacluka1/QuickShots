@@ -23,6 +23,8 @@ internal static class CaptureCountdown
             HorizontalAlignment = HorizontalAlignment.Center,
             TextAlignment = TextAlignment.Center
         };
+        System.Windows.Automation.AutomationProperties.SetName(number, $"Capture in {seconds} seconds");
+        System.Windows.Automation.AutomationProperties.SetLiveSetting(number, System.Windows.Automation.AutomationLiveSetting.Polite);
         var caption = new TextBlock
         {
             Text = "Get ready to capture",
@@ -62,6 +64,7 @@ internal static class CaptureCountdown
             }
         };
 
+        System.Windows.Automation.AutomationProperties.SetName(window, "QuickShots capture countdown");
         window.Show();
         try
         {
@@ -69,6 +72,7 @@ internal static class CaptureCountdown
             {
                 cancellationToken.ThrowIfCancellationRequested();
                 number.Text = remaining.ToString();
+                System.Windows.Automation.AutomationProperties.SetName(number, $"Capture in {remaining} seconds");
                 await Task.Delay(TimeSpan.FromSeconds(1), cancellationToken);
             }
         }
